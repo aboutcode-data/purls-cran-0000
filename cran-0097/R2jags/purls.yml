@@ -54,3 +54,4 @@
 - pkg:cran/R2jags@0.7-1.1
 - pkg:cran/R2jags@0.8-5
 - pkg:cran/R2jags@0.8-9
+- pkg:cran/R2jags@0.9-0
