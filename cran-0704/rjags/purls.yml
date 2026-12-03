@@ -55,3 +55,4 @@
 - pkg:cran/rjags@4-8
 - pkg:cran/rjags@4-9
 - pkg:cran/rjags@5-5
+- pkg:cran/rjags@5-6
