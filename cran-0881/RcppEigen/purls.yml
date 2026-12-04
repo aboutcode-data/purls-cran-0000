@@ -37,3 +37,4 @@
 - pkg:cran/RcppEigen@0.3.4.0.0
 - pkg:cran/RcppEigen@0.3.4.0.1
 - pkg:cran/RcppEigen@0.3.4.0.2
+- pkg:cran/RcppEigen@0.5.0.1-1
