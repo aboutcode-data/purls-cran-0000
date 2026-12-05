@@ -21,3 +21,4 @@
 - pkg:cran/RPostgres@1.4.7
 - pkg:cran/RPostgres@1.4.8
 - pkg:cran/RPostgres@1.4.9
+- pkg:cran/RPostgres@1.5.0
