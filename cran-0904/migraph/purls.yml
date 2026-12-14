@@ -37,3 +37,4 @@
 - pkg:cran/migraph@1.6.8
 - pkg:cran/migraph@1.7.0
 - pkg:cran/migraph@1.7.2
+- pkg:cran/migraph@2.0.0
