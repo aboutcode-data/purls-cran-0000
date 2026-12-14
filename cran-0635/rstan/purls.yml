@@ -24,6 +24,7 @@
 - pkg:cran/rstan@2.32.5
 - pkg:cran/rstan@2.32.6
 - pkg:cran/rstan@2.32.7
+- pkg:cran/rstan@2.39.1
 - pkg:cran/rstan@2.7.0-1
 - pkg:cran/rstan@2.8.0
 - pkg:cran/rstan@2.8.1
