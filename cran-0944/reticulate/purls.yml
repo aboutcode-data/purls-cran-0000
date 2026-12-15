@@ -48,6 +48,7 @@
 - pkg:cran/reticulate@1.45.0
 - pkg:cran/reticulate@1.46.0
 - pkg:cran/reticulate@1.47.0
+- pkg:cran/reticulate@1.48.0
 - pkg:cran/reticulate@1.5
 - pkg:cran/reticulate@1.6
 - pkg:cran/reticulate@1.7
