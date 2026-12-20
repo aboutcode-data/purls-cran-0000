@@ -18,6 +18,7 @@
 - pkg:cran/BiocManager@1.30.25
 - pkg:cran/BiocManager@1.30.26
 - pkg:cran/BiocManager@1.30.27
+- pkg:cran/BiocManager@1.30.28
 - pkg:cran/BiocManager@1.30.3
 - pkg:cran/BiocManager@1.30.4
 - pkg:cran/BiocManager@1.30.7
