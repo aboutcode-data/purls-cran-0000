@@ -44,3 +44,4 @@
 - pkg:cran/jsonlite@1.9.0
 - pkg:cran/jsonlite@1.9.1
 - pkg:cran/jsonlite@2.0.0
+- pkg:cran/jsonlite@2.1.0
